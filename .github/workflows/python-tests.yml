@@ -22,10 +22,12 @@ jobs:
       - name: Run unit tests (coverage + junit)
         run: |
           mkdir -p reports
-          # Run under coverage to produce coverage.xml and HTML
-          coverage run --source=. run_insurance_tests.py
-          coverage xml -o reports/coverage.xml
-          coverage html -d reports/coverage_html || true
+          # Run unit tests under coverage using the stdlib test discovery. Running
+          # coverage over the runner script can re-run suites or incur extra
+          # overhead; using unittest discovery is more stable in CI.
+          python -m coverage run --source=. -m unittest discover -v
+          python -m coverage xml -o reports/coverage.xml
+          python -m coverage html -d reports/coverage_html || true
       - name: Upload test artifacts
         uses: actions/upload-artifact@v4
         with:
