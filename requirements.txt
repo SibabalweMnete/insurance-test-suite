@@ -1,0 +1,7 @@
+# Requirements for insurance-test-suite
+# The project uses stdlib-only tests, but CI and reporting benefit from these tools:
+coverage==7.5.0
+ruff==0.13.0
+pre-commit==3.4.0
+
+# Add packages here if you extend the runner or switch to pytest

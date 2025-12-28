@@ -1,0 +1,18 @@
+{
+  "policies": [
+    {
+      "policy_number": "POL001",
+      "holder_name": "John Doe",
+      "holder_id": "8501015800080",
+      "coverage_amount": 500000,
+      "status": "Active"
+    },
+    {
+      "policy_number": "POL002",
+      "holder_name": "Jane Smith",
+      "holder_id": "9002020800090",
+      "coverage_amount": 300000,
+      "status": "Active"
+    }
+  ]
+}
