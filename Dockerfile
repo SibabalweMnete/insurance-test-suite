@@ -10,5 +10,6 @@ COPY . /app
 RUN python -m pip install --upgrade pip \
     && if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-# Run tests when container starts (keeps it simple for demo)
+# Run tests when container starts
+
 CMD ["python", "run_insurance_tests.py"]
