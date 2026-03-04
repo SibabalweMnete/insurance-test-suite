@@ -46,14 +46,4 @@ docker build -t insurance-test-suite:latest .
 docker run --rm insurance-test-suite:latest
 ```
 
-Notes for recruiters
-- The test suite demonstrates domain knowledge (age-from-SA-ID, beneficiary rules, premium risk adjustments).
-- Small, fast unit tests make the repo ideal for showing CI integration, test reporting, and pull request validation.
-- Suggestions for expansion: add property-based tests for numeric stability, integrate mutation testing to prove test effectiveness, and add end-to-end tests that exercise an API layer.
-
-If you'd like, I can:
-- add a GitHub Actions workflow that runs the tests and stores artifacts (logs),
-- add realistic sample JSON test data under `test_data/`, and
-- extend the runner to generate JUnit-compatible XML for CI dashboards.
-
 
